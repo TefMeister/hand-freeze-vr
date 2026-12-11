@@ -171,3 +171,8 @@ OpenXR headers in `third_party/openxr/` are from the Khronos Group's
 elliotttate and webhead2oo9 (MIT).
 
 If you should be credited here and are not, open an issue on this repository and it will be fixed.
+
+## Licence
+
+Hand Freeze is MIT-licensed: see [LICENSE](LICENSE). The OpenXR headers under `third_party/` keep their own licence (Apache-2.0).
+
