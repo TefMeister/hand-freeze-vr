@@ -47,6 +47,14 @@ Download the zip from [Releases](https://github.com/TefMeister/hand-freeze-vr/re
 rights are needed. With the [Lanes plugin](https://github.com/TefMeister/lanes-plugin), `/lanes:setup` installs it
 for you and `/lanes:update` says when a newer one is out.
 
+## "Unknown Publisher"
+
+Hand Freeze is not signed with a paid certificate, so Windows may call it "Unknown Publisher", and PowerShell may ask before it runs `install.ps1` from a downloaded zip. That is expected for a small free tool and it is safe to go on: choose **Run** (or right-click the zip, **Properties**, tick **Unblock**, then unzip again).
+
+## Taking it off
+
+Press **OFF** in Hand Freeze first: that takes its layer out of Windows' OpenXR list, so games stop loading it. Close it, then delete the folder `%LOCALAPPDATA%\Programs\HandFreeze` (its settings are in there too) and the **Hand Freeze** icon on the desktop. Nothing else is left on the PC.
+
 ## Use
 
 1. Double-click **Hand Freeze** on the desktop and press the round switch: **ON**. Leave it on.
