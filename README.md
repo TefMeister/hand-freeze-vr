@@ -21,9 +21,11 @@
   window: the frozen hands follow your real hand; the right stick turns and tilts them, the left stick pushes and pulls.
   Needs Window View 1.16 or newer. Not worn yet.
 - The sticks: **RIGHT stick click** freezes / un-freezes both hands; **LEFT stick click** is Window View's pointers.
-- Checked with no game: `HandFreeze.exe --selftest` (21 checks), `test/pose_test.py` and `test/other_layer_test.py` on
-  the OpenXR Simulator (close the real Hand Freeze window first: an open one answers for the test's "closed app").
-  **v6 is not yet run in a real game or worn.**
+- Checked with no game: `HandFreeze.exe --selftest` (22 checks), `test/pose_test.py` and `test/other_layer_test.py` on
+  the OpenXR Simulator (close the real Hand Freeze window first: an open one answers for the test's "closed app"),
+  all pass again for the v6.1 download (2026-12-14). **v6 was worn in Resident Evil Village (2026-11-25):** the spot
+  list followed the gun, but the pointers stuck to the frozen hands; **v6.1** leaves Window View's pointer rays alone
+  and names the gun in the headline (LEMI, not ri3046). v6.1's fix is checked on the pretend headset; not yet worn.
 - The family look came on 2026-11-25 (v5); the pixel-art window before it is in `archive/2026-11-25-pixel-window/`.
 
 A small desktop app that freezes your VR hands in place, so you can set the controllers down and fine-tune
@@ -42,6 +44,8 @@ one hand while dragging sliders on the monitor was the only way before.
 
 ## Get it
 
+The newest is **v6.1** (2026-12-14): [HandFreeze-v6.1.zip](https://github.com/TefMeister/hand-freeze-vr/releases/download/v6.1/HandFreeze-v6.1.zip),
+check it against `SHA256SUMS.txt` on the [release page](https://github.com/TefMeister/hand-freeze-vr/releases/tag/v6.1).
 Download the zip from [Releases](https://github.com/TefMeister/hand-freeze-vr/releases), unzip it, right-click
 `install.ps1` and choose **Run with PowerShell**. A **Hand Freeze** icon appears on the desktop; no administrator
 rights are needed. With the [Lanes plugin](https://github.com/TefMeister/lanes-plugin), `/lanes:setup` installs it
