@@ -165,6 +165,23 @@ holds the buttons, and with the box unticked or the app closed the click crouche
   (Tefa, 2026-10-14 23:00: "hand freeze with buttons is working!") `[verified-live 2026-10-14, n=1]`.
 - Hand tracking (finger tracking without controllers) is not held, only controller poses.
 
+## Virus scanners may flag this download
+
+We asked about 74 virus scanners about this download (version v6.1, asked 2026-12-26). Most find nothing, and neither does Windows' own scanner. These flag it as possibly not safe:
+
+- `HandFreeze-v6.1.zip`: Bkav: W32.Malware.6DA92B13; Kingsoft: malware.kb.c.896; Malwarebytes: MachineLearning/Anomalous.100%
+
+Every label above is a general one, a guess from the file's shape, not the name of one particular known virus. Small, new programs without a paid maker's certificate get such labels, and so do tools that reach into a running game. We do not pay for a certificate, so this will likely stay.
+
+What you can do:
+
+- Read the source in this repository; the download is built from it.
+- Ask the scanners yourself: look the file's fingerprint (SHA-256) up at virustotal.com.
+- A newer version is a new file and can get other answers than the ones above.
+- If your own virus scanner stops it, do not switch the scanner off for us. Open an issue here instead.
+
+Fingerprint of `HandFreeze-v6.1.zip`: `6dc24fdd7343cb1151014ca27d5746f0f94ed5eb13064e967f2a5614eedd7a3d`
+
 ## Credit
 
 The font is [Silkscreen](https://fonts.google.com/specimen/Silkscreen) by Jason Kottke, SIL Open Font
